@@ -15,3 +15,5 @@ Celeste is a Twitch bot. She started as a passion project and eventually became 
 ## Can I Use Celeste?
 
 You can! Celeste's code is, and always will be, free. An installer for Windows and major Linux distributions is in the works (and possibly for macOS as well some day). Be aware, though, that while Celeste is _available_ to the general public, that is not her primary purpose. Non-technical streamers may find Celeste difficult to set up and use. Before taking Celeste for a spin, _make sure she's the right bot for you!_
+
+# Features
