@@ -59,6 +59,8 @@ cmake --build . --parallel
 cmake --install .
 ```
 
+* Copy the `libcrypto` and `libssl` `.dll` files from your OpenSSL installation path to the `bin` sub folder of your Qt installation path.
+
 ## Celeste
 
 * Clone the repository using `git`
