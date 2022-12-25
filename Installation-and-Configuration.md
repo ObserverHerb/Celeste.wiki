@@ -1,13 +1,8 @@
-The most difficult part of running Celeste is setting up the infrastructure to support the bot. Celeste's design is significantly different from other Twitch bots. Because she's not a "web app," there are some steps involved in authorizing the application and establishing communication with Twitch.
+You will need the following to run Celeste.
 
-## Registering the Bot With Twitch
+* A developer account with Twitch. (Any Twitch user can create one here: https://dev.twitch.tv)
+* An SSL certificate. (Twitch does not acknowledge self-signed certificates. One can be obtained for free from https://letsencrypt.org).
+* A web server on your local network that can receive requests from Twitch over port 443 and redirect them to the machine running Celeste (default port 4443). This is for authentication and receiving events such as cheers and subscriptions.
 
-Because Celeste runs locally on the user's computer, the user will need to have their own developer account registered on dev.twitch.tv and obtain their own client ID and secret. _Do not share your client secret!_
+# Windows
 
-## Setting Up a Web Server for Receiving Events
-
-Celeste requires a web server between her and Twitch to receive events from Twitch such as raids, redemptions, and subscriptions. For security reasons, Celeste does not contain a web server of her own, so the user will need to install one.
-
-### Obtaining an SSL Certificate
-
-Twitch's EventSub API requires SSL (https://). This means the callback URL the user configures and points to their web server will need to have a valid SSL certificate. 
